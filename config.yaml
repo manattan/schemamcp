@@ -1,0 +1,9 @@
+# SQL Schema MCP Server Configuration
+# このファイルで複数のデータベース・スキーマファイルを定義します
+
+databases:
+  # メインデータベース
+  - name: main
+    type: mysql
+    schema_file: ./examples/schemas/main.sql
+    description: メインデータベース

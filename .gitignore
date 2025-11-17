@@ -1,0 +1,12 @@
+.lbox/.env.*
+.lbox/home/sandbox/
+.claude/**
+!.claude/
+!.claude/settings.json
+
+# Go build files
+schemamcp
+*.exe
+*.dll
+*.so
+*.dylib
